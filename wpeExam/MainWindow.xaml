@@ -1,0 +1,42 @@
+﻿<Window x:Class="wpeExam.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:wpeExam"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Margin="10">
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"></ColumnDefinition>
+            <ColumnDefinition Width="400"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+
+        <ListView Grid.Column="0" x:Name="todoList">
+
+        </ListView>
+
+        <Grid Grid.Column="1" VerticalAlignment="Top">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"></ColumnDefinition>
+                <ColumnDefinition Width="*"></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"></RowDefinition>
+                <RowDefinition Height="Auto"></RowDefinition>
+                <RowDefinition Height="Auto"></RowDefinition>
+            </Grid.RowDefinitions>
+
+            <Label Grid.Row="0" Grid.Column="0" Content="Tytul"></Label>
+            <TextBox Grid.Row="0" Grid.Column="1" x:Name="title"></TextBox>
+
+            <Label Grid.Row="1" Grid.Column="0" Content="Termin"></Label>
+            <DatePicker Grid.Row="1" Grid.Column="1" x:Name="dataToDo"></DatePicker>
+
+            <Button Click="Button_Click" Content="Dodaj" Grid.Column="0" Grid.Row="2" Margin="5"></Button>
+        </Grid>
+    </Grid>
+
+</Window>
